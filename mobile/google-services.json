@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "100163670666",
+    "project_id": "donsang-a8b49",
+    "storage_bucket": "donsang-a8b49.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:100163670666:android:9e4231cdd3ec793b041373",
+        "android_client_info": {
+          "package_name": "com.salma.donsang"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCbrfb65UYcBHdvU4ug01K8i-hMq3MvwL4"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
